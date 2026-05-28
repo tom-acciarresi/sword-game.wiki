@@ -1,2 +1,2 @@
-Entry which to begin code execution.
+Class from which to begin code execution.
 Includes `main` method exclusively.
