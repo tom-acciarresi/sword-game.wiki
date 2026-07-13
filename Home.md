@@ -1,1 +1,1 @@
-Welcome to the progetto-mdc2026 wiki!
+Documentation for classes present in this project
