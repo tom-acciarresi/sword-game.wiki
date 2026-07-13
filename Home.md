@@ -13,10 +13,10 @@ Documentation for classes present in this project
 ### Entities
 
 - [[Character2D]]
-- [[Player]]
-- [[Enemy]]
-	- [[EnemyData]]
-	- [[EnemyType]]
+	- [[Player]]
+	- [[Enemy]]
+		- [[EnemyData]]
+		- [[EnemyType]]
 - [[AnimationPlayer]]
 	- [[Animation]]
 - [[CollisionSystem]]
@@ -28,7 +28,7 @@ Documentation for classes present in this project
 	- [[Tile]]
 	- [[TileData]]
 - [[Level]]
-- [[LevelData]]
+	- [[LevelData]]
 - [[RoomTransition]]
 	- [[RoomTransitionData]]
 
@@ -58,3 +58,7 @@ Documentation for classes present in this project
 ### Tools
 
 - [[LevelEditor]]
+
+## Meta
+
+- [[Resources]]

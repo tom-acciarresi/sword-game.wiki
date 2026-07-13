@@ -1,4 +1,4 @@
-Extends javafx's "Application" class
+**Extends `Application`**
 
 Initializes [[AssetLibrary]] and [[GameLoop]]
 
