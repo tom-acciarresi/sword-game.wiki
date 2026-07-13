@@ -2,7 +2,7 @@
 
 Data stored:
 
-- Current [[Level|room]]
+- Current [room](Level)
 - Last [[Player]] position
 - [[Player]] health
 - [[Player]] kills

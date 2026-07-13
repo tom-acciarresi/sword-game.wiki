@@ -7,9 +7,9 @@ Children:
 - [[UI]]
 - Level container (Group)
 	- [[TileGrid]]
-	- HashSet of [[Enemy|enemies]]
+	- HashSet of [enemies](Enemy)
 	- [[Player]]
-	- HashSet of [[RoomTransition|room transitions]]
+	- HashSet of [room transitions](RoomTransition)
 
 Level container is offset downward to leave space for the UI
 

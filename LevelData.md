@@ -2,6 +2,6 @@
 
 Made up of:
 
-- Array of [[TileData|tile]] indices
+- Array of [tile](TileData) indices
 - Map of every [[Enemy]] and their locations
-- Set of all [[RoomTransitionData|entries and exits]] from the level
+- Set of all [entries and exits](RoomTransitionData) from the level
