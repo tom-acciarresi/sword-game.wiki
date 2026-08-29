@@ -1,4 +1,4 @@
-Loads all resources into memory before the application starts
+_Asynchronously_ loads all resources into memory before the application starts
 
 Provides
 
