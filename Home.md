@@ -53,7 +53,6 @@ Documentation for classes present in this project
 
 - [[FileResourceReader]]
 - [[ImageResourceLoader]]
-- [[ObjectResourceDeserializer]]
 
 ### Tools
 
